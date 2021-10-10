@@ -4,4 +4,4 @@
 
 ## Column
 
-## Relationships
+## Relationship
