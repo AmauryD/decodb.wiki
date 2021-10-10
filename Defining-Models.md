@@ -1,5 +1,3 @@
-# Defining Models
-
 ## Entity
 
 Models are decorated with the `@Entity` decorator.
