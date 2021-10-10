@@ -40,10 +40,7 @@ Columns are decorated with the Column Decorator.
   - length (optional): number
 
 ```ts
-@Entity({
-  name: "articles",
-  timestamps: true,
-})
+@Entity("articles")
 export class Article extends DenoDB.Model {
   @Column({
     type: DenoDB.DataTypes.STRING,
@@ -60,10 +57,7 @@ export class Article extends DenoDB.Model {
 Same as above, but `primaryKey` option is always true.
 
 ```ts
-@Entity({
-  name: "articles",
-  timestamps: true,
-})
+@Entity("articles")
 export class Article extends DenoDB.Model {
   ...
   @PrimaryColumn({ type: DenoDB.DataTypes.INTEGER, autoIncrement: true })
